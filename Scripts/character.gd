@@ -14,7 +14,7 @@ const SENSITIVITY = 0.005
 @onready var rayCast: RayCast3D = $Head/Camera3D/RayCast3D
 @onready var finalScreen = $"Game Finish Screen"
 @onready var npcChatBox = $TextBoxes
-
+@onready var clock = $countDown
 var pickedObject: Node3D = null
 #var marker: Marker3D = null
 var gravity = (ProjectSettings.get_setting("physics/3d/default_gravity"))
@@ -57,6 +57,7 @@ func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	finalScreen.visible = false
 	npcChatBox.visible = false
+	clock.visible = true
 
 
 ## handles close, mouse movement

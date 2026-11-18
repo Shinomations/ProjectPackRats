@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c4dvy5t8tf2b"]
+
+[ext_resource type="Script" uid="uid://dm3n7o1yg2hg2" path="res://Nodes/playerNodes/count_down.gd" id="1_3kciw"]
+[ext_resource type="FontFile" uid="uid://b3dalhr0c7g13" path="res://Fonts/PixelTactical-AWOx.ttf" id="1_5qwk5"]
+
+[node name="countDown" type="Control" unique_id=1189772567]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3kciw")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=874636666]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -108.0
+offset_bottom = 47.0
+grow_horizontal = 0
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer" unique_id=1441076139]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_5qwk5")
+theme_override_font_sizes/font_size = 36
+text = "5:00"
+scroll_fit_content_width = true

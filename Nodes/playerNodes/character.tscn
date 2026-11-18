@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://d3dyeyywpdrfc" path="res://Sprites & images/cursor-sprites/bubble.png" id="5_34xvd"]
 [ext_resource type="Script" uid="uid://bit085pcio7ej" path="res://Scripts/cursor.gd" id="5_cko0d"]
 [ext_resource type="PackedScene" uid="uid://bmmceopakuqws" path="res://Nodes/playerNodes/text_boxes.tscn" id="7_ser6f"]
+[ext_resource type="PackedScene" uid="uid://c4dvy5t8tf2b" path="res://Nodes/playerNodes/countDown.tscn" id="8_ser6f"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vu45j"]
 radius = 0.3
@@ -2882,3 +2883,6 @@ stretch_mode = 4
 
 [node name="TextBoxes" parent="." unique_id=1739573019 instance=ExtResource("7_ser6f")]
 process_priority = 2
+
+[node name="countDown" parent="." unique_id=1189772567 instance=ExtResource("8_ser6f")]
+mouse_filter = 2
