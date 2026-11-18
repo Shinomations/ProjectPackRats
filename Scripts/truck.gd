@@ -36,6 +36,7 @@ func _ready() -> void:
 	stats = get_tree().get_first_node_in_group("GlobalStats")
 	player = get_tree().get_first_node_in_group("player")
 	
+	
 func updateCapacity(relativeChange: float, _action: String) -> void:
 	remainingCapacity += relativeChange
 
@@ -73,15 +74,14 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 			NumberOfBoxesWithOLAbility += 1
 			i.otherBoxLoadedAbility(body)
 			alreadyBeen.append(boxTracking)
-	print("Number Of Boxes With OL Ability is " + str(NumberOfBoxesWithOLAbility))
-	print(alreadyBeen.has(body))
-	print("boxes still in world" + str(boxesInTruck.size() - get_tree().get_nodes_in_group("boxes").size()))
-	if remainingCapacity < capacityNeededTooLeave or weightRef.WeightLeft <= 0 or boxesInTruck.size() == get_tree().get_nodes_in_group("boxes").size():
-		print("remainingCapacity is" + str(remainingCapacity))
-		print("capacityNeededTooLeave is" + str(capacityNeededTooLeave))
-		print("truckTextUpdate2.WeightLeft is" + str(weightRef.WeightLeft))
-		print("boxesInTruck.size() is" + str(boxesInTruck.size()))
-		print("number of boxes in group is " + str(get_tree().get_nodes_in_group("boxes").size()))
+	print("Boxes In truck count = " + str(boxesInTruck.size()))
+	print("boxes in world count = " + str(get_tree().get_nodes_in_group("boxes").size()))
+	#Doors Openable test
+	if (boxesInTruck.size() == get_tree().get_nodes_in_group("boxes").size() and not get_tree().get_nodes_in_group("doors").is_empty()):
+		for i in get_tree().get_nodes_in_group("doors"):
+			i.canBeOpened = true
+	#Game End Test
+	if remainingCapacity < capacityNeededTooLeave or weightRef.WeightLeft <= 0 or (boxesInTruck.size() == get_tree().get_nodes_in_group("boxes").size() and get_tree().get_nodes_in_group("doors").is_empty()):
 		isleaving = true
 		await LeavingPath.loadingEnded()
 

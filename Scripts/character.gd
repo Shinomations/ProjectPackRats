@@ -100,7 +100,7 @@ func _input(event):
 				collider.revealChatter()
 			return
 		var p = collider
-		print("colliding with " + str(p))
+		
 		if collider != null and collider.is_in_group("container") and pickedObject != null:
 			collider.contain(pickedObject)
 			return
@@ -128,6 +128,8 @@ func _input(event):
 				
 			if collider.is_in_group("boxes"):
 				pick_up_object(collider)
+			if collider.is_in_group("doors"):
+				collider.open()
 
 	
 		

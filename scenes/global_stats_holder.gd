@@ -7,3 +7,14 @@ var objectsMoved: int = 0
 var objectsLoaded: int = 0
 #even when reloaded this stays
 var objectsUnloaded: int = 0
+#Global preset starting counts
+@export var globalDoorCount: int = 0
+@export var globalBoxCount: int = 0
+#unit collecting
+var speedPackedUnits = []
+var destroyedUnits = []
+var cashedUnits = []
+var doorsOpened = []
+#End game test
+var allDoorsOpen: bool = false
+var truckIsFull: bool = false

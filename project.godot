@@ -46,6 +46,7 @@ items=""
 GlobalStats=""
 container=""
 Furniture=""
+doors=""
 
 [importer_defaults]
 

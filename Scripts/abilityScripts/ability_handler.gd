@@ -45,10 +45,14 @@ extends Node3D
 var chosen
 var player
 var randomTier = randi_range(1,5)
+
 @export var makeRandom: bool
+@export var createOnready: bool
 @export var specificUnit: String
 func _ready() -> void:
 	player = get_tree().get_first_node_in_group("player")
+	if not createOnready:
+		return
 	var ArrayArray = {
 		Contains: 3.0,
 		items: 5.0,
@@ -108,3 +112,37 @@ func rolling(tops: Dictionary):
 		currentTotal += tops[i]
 		if roll <= currentTotal:
 			return i
+
+func beginRandom():
+	var ArrayArray = {
+		Contains: 3.0,
+		items: 5.0,
+		Tier1: 5.0,
+		Tier2: 4.0,
+		Tier3: 3.0,
+		Tier4: 2.0,
+		Tier5: 1.0,
+		Furniture: 3.0
+	}
+	var beginRolling = rolling(ArrayArray)
+	
+	if makeRandom == true:
+		var randomArray = beginRolling.keys().pick_random()
+		print(randomArray)
+		if items.has(randomArray):
+			chosen = "res://Nodes/itemNodes/i_" + randomArray + ".tscn"
+		elif Contains.has(randomArray):
+			chosen = "res://Nodes/itemNodes/c_" + randomArray + ".tscn"
+		elif Furniture.has(randomArray):
+			chosen = "res://Nodes/itemNodes/f_" + randomArray + ".tscn"
+		else:
+			print(randomArray)
+			chosen = "res://Nodes/itemNodes/z_" + randomArray + ".tscn"
+			print(chosen)
+	else:
+		chosen =  "res://Nodes/itemNodes/" + specificUnit + ".tscn"
+	
+	
+	var myLocation = self.global_position 
+	
+	spawn_without_preloading(chosen, myLocation)

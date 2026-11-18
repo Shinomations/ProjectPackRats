@@ -3,7 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://bx2fot2sqqx1w" path="res://Nodes/playerNodes/character.tscn" id="1_0wfyh"]
 [ext_resource type="AudioStream" uid="uid://bnfix51xqfnvq" path="res://Sounds & music/Music/packrats 1.mp3" id="2_jkv2x"]
 [ext_resource type="PackedScene" uid="uid://bj5rml2yql7e5" path="res://Nodes/itemNodes/SpawnLocal.tscn" id="2_sugp2"]
-[ext_resource type="PackedScene" uid="uid://dkjhq4wi2bcce" path="res://Nodes/itemNodes/z_bb.tscn" id="4_muem4"]
 [ext_resource type="MeshLibrary" uid="uid://fxnior5cld4f" path="res://models/GridMap/GridMesh5.tres" id="5_a8y0u"]
 [ext_resource type="Script" uid="uid://bjq3rcdygf16h" path="res://scenes/path_3d.gd" id="6_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://dh7a7vyx5puga" path="res://models/trucks/RoadTruck/truckPlaceholder_truckbody.png" id="6_tefeu"]
@@ -17,6 +16,7 @@
 [ext_resource type="Script" uid="uid://5f5yyj8cxpvi" path="res://scenes/killzone.gd" id="16_jbj1t"]
 [ext_resource type="PackedScene" uid="uid://cr501w4y8suia" path="res://k_CamShaft.tscn" id="16_muem4"]
 [ext_resource type="Script" uid="uid://ix1va1ipqc0u" path="res://scenes/global_stats_holder.gd" id="17_muem4"]
+[ext_resource type="PackedScene" uid="uid://cj1yucv7s5mx4" path="res://Nodes/environmentNodes/doors.tscn" id="18_dp3eg"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1bvp3"]
 sky_top_color = Color(0.01643492, 0.47359622, 0.72901493, 1)
@@ -353,53 +353,30 @@ omni_attenuation = 0.398
 [node name="Moveables" type="Node" parent="." unique_id=1676812572]
 
 [node name="SpawnLocal" parent="Moveables" unique_id=1721328369 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7783885, 2.4643488, -5.501483)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.520054, 2.4643488, -21.593605)
+makeRandom = true
 specificUnit = "i_trophie"
 
-[node name="SpawnLocal3" parent="Moveables" unique_id=1451628802 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7158933, 2.4643488, -5.501483)
-specificUnit = "z_bones"
-
-[node name="SpawnLocal2" parent="Moveables" unique_id=1937544027 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.778389, 2.4643488, -5.501483)
-specificUnit = "z_bones"
-
-[node name="SpawnLocal4" parent="Moveables" unique_id=853027323 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.715893, 2.4643488, -5.501483)
-specificUnit = "z_Nails"
-
-[node name="SpawnLocal5" parent="Moveables" unique_id=1876430998 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7783885, 2.4643488, -3.501483)
+[node name="SpawnLocal2" parent="Moveables" unique_id=359954949 instance=ExtResource("2_sugp2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.781626, 2.4643488, -29.484613)
 makeRandom = true
-specificUnit = "z_Nails"
+specificUnit = "i_trophie"
 
-[node name="SpawnLocal6" parent="Moveables" unique_id=850368288 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7158933, 2.4643488, -3.4894521)
+[node name="SpawnLocal3" parent="Moveables" unique_id=404424885 instance=ExtResource("2_sugp2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6186433, 6.8354707, -22.792686)
 makeRandom = true
-specificUnit = "z_Nails"
+specificUnit = "i_trophie"
 
-[node name="SpawnLocal7" parent="Moveables" unique_id=1647411068 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.778389, 2.4643488, -3.501483)
-specificUnit = "z_Nails"
-
-[node name="SpawnLocal8" parent="Moveables" unique_id=766564394 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.715893, 2.4643488, -3.501483)
-specificUnit = "z_Nails"
-
-[node name="SpawnLocal9" parent="Moveables" unique_id=1997850174 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7783885, 2.4643488, -1.501483)
+[node name="SpawnLocal4" parent="Moveables" unique_id=269798087 instance=ExtResource("2_sugp2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0378942, 6.8354707, -29.704647)
 makeRandom = true
-specificUnit = "z_Nails"
+specificUnit = "i_trophie"
 
-[node name="SpawnLocal10" parent="Moveables" unique_id=960941824 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7158933, 2.4643488, -1.501483)
+[node name="SpawnLocal5" parent="Moveables" unique_id=651177505 instance=ExtResource("2_sugp2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.867661, 1.685358, -14.744763)
 makeRandom = true
-specificUnit = "f_couch"
-
-[node name="baseBox" parent="Moveables" unique_id=1305476861 instance=ExtResource("4_muem4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 2, -38)
-disable_mode = 0
-motion_mode = 1
+createOnready = true
+specificUnit = "i_trophie"
 
 [node name="RegGrid" type="GridMap" parent="." unique_id=1329582217]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5, -1.5, -0.5)
@@ -518,6 +495,23 @@ transform = Transform3D(0.56568545, 0, 0.56568545, 0, 0.8, 0, -0.56568545, 0, 0.
 
 [node name="GlobalStatsHolder" type="Marker3D" parent="." unique_id=17633074 groups=["GlobalStats"]]
 script = ExtResource("17_muem4")
+globalDoorCount = 3
+
+[node name="Doors" parent="." unique_id=749775747 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.07624, 2.5, -27.702053)
+boxesInThisRoom = [NodePath("../Moveables/SpawnLocal2")]
+
+[node name="Doors2" parent="." unique_id=1921730045 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.266226, 6.5004, -22.90929)
+boxesInThisRoom = [NodePath("../Moveables/SpawnLocal3")]
+
+[node name="Doors3" parent="." unique_id=1099744159 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25, 6.519773, -27.701366)
+boxesInThisRoom = [NodePath("../Moveables/SpawnLocal4")]
+
+[node name="Doors4" parent="." unique_id=661871020 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9457755, 2.6721115, -17.849468)
+boxesInThisRoom = [NodePath("../Moveables/SpawnLocal")]
 
 [connection signal="body_entered" from="PassingTruck/PathFollow3D/Cylinder_001/Area3D" to="PassingTruck/PathFollow3D/Cylinder_001/Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="PassingTruck/PathFollow3D/Cylinder_001/Area3D2" to="PassingTruck/PathFollow3D/Cylinder_001/Area3D2" method="_on_body_entered"]
