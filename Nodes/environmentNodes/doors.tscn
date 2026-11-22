@@ -1,12 +1,10 @@
 [gd_scene format=3 uid="uid://cj1yucv7s5mx4"]
 
 [ext_resource type="Script" uid="uid://chwjk8iixkp2j" path="res://doors.gd" id="1_rt8js"]
+[ext_resource type="PackedScene" uid="uid://6jwtv466wgvx" path="res://models/door.glb" id="2_uexqx"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hwta1"]
-size = Vector3(1.5, 2.5, 0.25)
-
-[sub_resource type="BoxMesh" id="BoxMesh_hwta1"]
-size = Vector3(1.5, 2.5, 0.25)
+size = Vector3(1.2427368, 2.5, 0.25)
 
 [node name="Doors" type="StaticBody3D" unique_id=661871020 groups=["doors"]]
 collision_layer = 12
@@ -14,7 +12,8 @@ collision_mask = 5
 script = ExtResource("1_rt8js")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1406627597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0008239746, 0, 0)
 shape = SubResource("BoxShape3D_hwta1")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1739738164]
-mesh = SubResource("BoxMesh_hwta1")
+[node name="door" parent="." unique_id=1762140636 instance=ExtResource("2_uexqx")]
+transform = Transform3D(-1.35505305e-08, 0, -0.31, 0, 0.31, 0, 0.31, 0, -1.35505305e-08, 0, 0, 0)
