@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Project_truckers"
-run/main_scene="uid://bcmx3d8ixguc2"
+run/main_scene="uid://dvtmivgcdvlsg"
 config/features=PackedStringArray("4.7", "Forward Plus")
 run/max_fps=60
 config/icon="res://icon.svg"

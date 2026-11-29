@@ -69,11 +69,11 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 	var NumberOfBoxesWithOLAbility:int = 0
 	stats.objectsLoaded += 1
 	for i in boxesInTruck:
-		var boxTracking = str(i.get_instance_id()) + "_" + str(body.get_instance_id())
-		if i.has_method("otherBoxLoadedAbility") and not alreadyBeen.has(boxTracking) and not boxesInTruckInContainer.has(i):
+		
+		if i.has_method("otherBoxLoadedAbility") and not boxesInTruckInContainer.has(i):
 			NumberOfBoxesWithOLAbility += 1
 			i.otherBoxLoadedAbility(body)
-			alreadyBeen.append(boxTracking)
+			
 	print("Boxes In truck count = " + str(boxesInTruck.size()))
 	print("boxes in world count = " + str(get_tree().get_nodes_in_group("boxes").size()))
 	#Doors Openable test

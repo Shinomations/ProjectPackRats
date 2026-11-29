@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dvtmivgcdvlsg"]
+
+[ext_resource type="Script" uid="uid://qufpwafxae68" path="res://main_menu.gd" id="1_wut1r"]
+
+[node name="Control" type="Control" unique_id=1594674484]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wut1r")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=309147592]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1129775283]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=2038176875]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1597769388]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 95
+text = "Packrats"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayButton" type="Button" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=2142305710]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 99
+text = "Play"
+
+[node name="Button2" type="Button" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=903135776]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Load"
+
+[node name="Button3" type="Button" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=2086175998]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Load"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=953464742]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]

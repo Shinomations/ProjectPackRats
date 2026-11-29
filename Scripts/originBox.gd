@@ -74,7 +74,8 @@ func _process(_delta):
 	CollectedWeight = 0
 	
 	for i in boxesAboveThis:
-		CollectedWeight += i.GivenWeight + i.CollectedWeight
+		if i and is_instance_valid(i):
+			CollectedWeight += i.GivenWeight + i.CollectedWeight
 	
 	
 	if GivenWeight < 0:
