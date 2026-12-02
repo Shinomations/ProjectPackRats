@@ -7,6 +7,10 @@
 [node name="baseBox" unique_id=1305476861 instance=ExtResource("1_16lcu")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 script = ExtResource("2_rglkb")
+FallingSquash = Vector3(1.7, 2.1, 1.7)
+landingSquash = Vector3(2.3, 1.5, 2.3)
+EndSquash = Vector3(2, 2, 2)
+size = Vector3(1, 1, 1)
 
 [node name="CollisionShape3D_MeshInstance3D#box" parent="." index="0" unique_id=709214072 instance=ExtResource("2_ghi18")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)

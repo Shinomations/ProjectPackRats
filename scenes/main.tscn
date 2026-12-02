@@ -356,20 +356,8 @@ omni_attenuation = 0.398
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.520054, 2.4643488, -21.593605)
 specificUnit = "z_Anvil"
 
-[node name="SpawnLocal2" parent="Moveables" unique_id=359954949 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.781626, 2.4643488, -29.484613)
-specificUnit = "z_Anvil"
-
-[node name="SpawnLocal3" parent="Moveables" unique_id=404424885 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6186433, 6.8354707, -22.792686)
-specificUnit = "z_Anvil"
-
-[node name="SpawnLocal4" parent="Moveables" unique_id=269798087 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0378942, 6.8354707, -29.704647)
-specificUnit = "z_Anvil"
-
 [node name="SpawnLocal5" parent="Moveables" unique_id=651177505 instance=ExtResource("2_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.867661, 1.685358, -14.744763)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.867661, 4.067028, -14.744763)
 createOnready = true
 specificUnit = "z_Anvil"
 
@@ -492,20 +480,8 @@ transform = Transform3D(0.56568545, 0, 0.56568545, 0, 0.8, 0, -0.56568545, 0, 0.
 script = ExtResource("17_muem4")
 globalDoorCount = 3
 
-[node name="Doors" parent="." unique_id=749775747 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
-transform = Transform3D(0.82, 0, 0, 0, 0.82, 0, 0, 0, 0.82, -11.000907, 2.5, -27.702053)
-boxesInThisRoom = [NodePath("../Moveables/SpawnLocal2")]
-
-[node name="Doors2" parent="." unique_id=1921730045 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
-transform = Transform3D(-3.715468e-08, 0, -0.85, 0, 0.85, 0, 0.85, 0, -3.715468e-08, -8.366341, 6.5004, -22.978611)
-boxesInThisRoom = [NodePath("../Moveables/SpawnLocal3")]
-
-[node name="Doors3" parent="." unique_id=1099744159 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9428737, 6.519773, -27.701366)
-boxesInThisRoom = [NodePath("../Moveables/SpawnLocal4")]
-
 [node name="Doors4" parent="." unique_id=661871020 node_paths=PackedStringArray("boxesInThisRoom") instance=ExtResource("18_dp3eg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9457755, 2.6721115, -17.716349)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.221125, 1.6099689, -11.8738785)
 boxesInThisRoom = [NodePath("../Moveables/SpawnLocal")]
 
 [connection signal="body_entered" from="PassingTruck/PathFollow3D/Cylinder_001/Area3D" to="PassingTruck/PathFollow3D/Cylinder_001/Area3D" method="_on_body_entered"]

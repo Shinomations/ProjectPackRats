@@ -27,7 +27,7 @@ func getBoxVolume(node: Node3D) -> float:
 	
 func getBoxScore(node: Node3D) -> float:
 	for child in node.get_children():
-		if child is CollisionShape3D and child.shape is BoxShape3D:
+		if child is CollisionShape3D and child.shape is BoxShape3D and isleaving == false:
 			var income = node.GivenIncome
 			return income
 	return 0.0
@@ -81,7 +81,10 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 		for i in get_tree().get_nodes_in_group("doors"):
 			i.canBeOpened = true
 	#Game End Test
-	if remainingCapacity < capacityNeededTooLeave or weightRef.WeightLeft <= 0 or (boxesInTruck.size() == get_tree().get_nodes_in_group("boxes").size() and get_tree().get_nodes_in_group("doors").is_empty()):
+	if remainingCapacity < capacityNeededTooLeave or weightRef.WeightLeft <= 0 or (boxesInTruck.size() == get_tree().get_nodes_in_group("boxes").size()):
+		for i in get_tree().get_nodes_in_group("doors"):
+			if not i.opened:
+				return
 		isleaving = true
 		await LeavingPath.loadingEnded()
 	else:

@@ -226,8 +226,9 @@ func pick_up_object(object):
 	print(holdingobject)
 	print(object.isPickUpable)
 	if not holdingobject and object.isPickUpable:
-		print("got through the if statement")
+
 		# Disable collision shapes before updating parent links
+		object.scale = object.EndSquash/3
 		_toggleCollision(object, true)
 		if object.scale == object.size:
 			object.scale = Vector3(object.scale.x / 2, object.scale.y / 2,object.scale.z / 2)
