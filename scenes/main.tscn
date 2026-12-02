@@ -354,29 +354,24 @@ omni_attenuation = 0.398
 
 [node name="SpawnLocal" parent="Moveables" unique_id=1721328369 instance=ExtResource("2_sugp2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.520054, 2.4643488, -21.593605)
-makeRandom = true
-specificUnit = "i_trophie"
+specificUnit = "z_Anvil"
 
 [node name="SpawnLocal2" parent="Moveables" unique_id=359954949 instance=ExtResource("2_sugp2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.781626, 2.4643488, -29.484613)
-makeRandom = true
-specificUnit = "i_trophie"
+specificUnit = "z_Anvil"
 
 [node name="SpawnLocal3" parent="Moveables" unique_id=404424885 instance=ExtResource("2_sugp2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6186433, 6.8354707, -22.792686)
-makeRandom = true
-specificUnit = "i_trophie"
+specificUnit = "z_Anvil"
 
 [node name="SpawnLocal4" parent="Moveables" unique_id=269798087 instance=ExtResource("2_sugp2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0378942, 6.8354707, -29.704647)
-makeRandom = true
-specificUnit = "i_trophie"
+specificUnit = "z_Anvil"
 
 [node name="SpawnLocal5" parent="Moveables" unique_id=651177505 instance=ExtResource("2_sugp2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.867661, 1.685358, -14.744763)
-makeRandom = true
 createOnready = true
-specificUnit = "i_trophie"
+specificUnit = "z_Anvil"
 
 [node name="RegGrid" type="GridMap" parent="." unique_id=1329582217]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5, -1.5, -0.5)

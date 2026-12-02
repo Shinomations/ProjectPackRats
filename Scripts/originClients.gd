@@ -14,10 +14,12 @@ var close = false
 var npcTextToEdit
 var player
 var truck
+var stats
 var CompletedAbility: bool
 func _ready() -> void:
 	player = get_tree().get_first_node_in_group("player")
 	truck = get_tree().get_first_node_in_group("truck")
+	stats = get_tree().get_first_node_in_group("GlobalStats")
 	npcTextToEdit = player.npcChatBox.get_child(1).get_child(0).get_child(0)
 	
 func _process(_delta: float) -> void:

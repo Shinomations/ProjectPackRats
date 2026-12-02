@@ -18,3 +18,7 @@ var doorsOpened = []
 #End game test
 var allDoorsOpen: bool = false
 var truckIsFull: bool = false
+var clientAbilityInAffect: bool = false
+
+#client specific test
+var TrucksUsed: int = 0
